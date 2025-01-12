@@ -1,2 +1,1 @@
-# ai-commit-message-gen
-AI powered commits.
+# ai-commit-message-gen v1.0.0
