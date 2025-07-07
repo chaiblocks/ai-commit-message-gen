@@ -1,1 +1,1 @@
-# Diff truncation logic added
+# CLI style flag added
