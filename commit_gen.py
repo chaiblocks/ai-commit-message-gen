@@ -1,1 +1,1 @@
-# CLI style flag added
+def auto_commit(msg): pass
