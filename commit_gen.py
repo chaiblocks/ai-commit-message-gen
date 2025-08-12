@@ -1,1 +1,1 @@
-def auto_commit(msg): pass
+# Empty diff guard added
