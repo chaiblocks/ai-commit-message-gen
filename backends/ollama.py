@@ -1,1 +1,1 @@
-def gen_ollama(diff): pass
+# Whitespace strip fixed
