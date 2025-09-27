@@ -1,0 +1,2 @@
+#!/bin/sh
+python commit_gen.py --hook $1
